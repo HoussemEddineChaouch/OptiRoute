@@ -1,17 +1,24 @@
 # OptiRoute
 
-_A Visual Traveling Salesman Problem (TSP) Solver_
+*A Visual Traveling Salesman Problem (TSP) Solver*
 
-![React](https://img.shields.io/badge/React-18-61dafb?logo=react&logoColor=white&style=flat)
-![ReactFlow](https://img.shields.io/badge/ReactFlow-11-blue?style=flat)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-3.4-38b2ac?logo=tailwind-css&logoColor=white&style=flat)
-![JavaScript](https://img.shields.io/badge/JavaScript-ES6-yellow?logo=javascript&logoColor=black&style=flat)
-![HTML5](https://img.shields.io/badge/HTML5-orange?logo=html5&logoColor=white&style=flat)
-![CSS3](https://img.shields.io/badge/CSS3-blue?logo=css3&logoColor=white&style=flat)
+<p align="center">
+  <img src="src/assets/OptiRoute%20Graph%20Logo.png" width="180" alt="OptiRoute Logo" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/React-18-61dafb?logo=react&logoColor=white&style=flat" />
+  <img src="https://img.shields.io/badge/ReactFlow-11-blue?style=flat" />
+  <img src="https://img.shields.io/badge/TailwindCSS-3.4-38b2ac?logo=tailwind-css&logoColor=white&style=flat" />
+  <img src="https://img.shields.io/badge/JavaScript-ES6-yellow?logo=javascript&logoColor=black&style=flat" />
+  <img src="https://img.shields.io/badge/HTML5-orange?logo=html5&logoColor=white&style=flat" />
+  <img src="https://img.shields.io/badge/CSS3-blue?logo=css3&logoColor=white&style=flat" />
+</p>
 
 ## Overview
 
-OptiRoute is a React-based web app that allows users to **create graphs**, **assign edge weights**, and **solve the Traveling Salesman Problem (TSP)** using a brute-force algorithm.  
+OptiRoute is a React-based web app that allows users to **create graphs**, **assign edge weights**, and **solve the Traveling Salesman Problem (TSP)** using a brute-force algorithm.
+
 It provides an **interactive graph canvas** powered by ReactFlow and a **step-by-step solution display** with detailed path costs.
 
 ---
@@ -29,9 +36,9 @@ It provides an **interactive graph canvas** powered by ReactFlow and a **step-by
 
 ## Live Demo
 
-https://opti-route-mu.vercel.app/
+[https://opti-route-mu.vercel.app/](https://opti-route-mu.vercel.app/)
 
-Try it locally 
+Try it locally.
 
 ---
 
@@ -59,18 +66,20 @@ npm start
 
 ## Project Structure
 
-```bash
+```text
 src/
- ├── components/
- │    ├── GraphCanvas.jsx
- │    ├── ControlPanel.jsx
- │    ├── ResultPanel.jsx
- ├── algorithms/
- │    └── tspBruteForce.js
- ├── functions/
- │    └── graphToMatrix.js
- ├── App.js
- └── index.js
+├── algorithms/
+│   └── tspBruteForce.js
+├── assets/
+│   ├── OptiRoute Graph Logo.png
+│   └── mapicon.png
+├── components/
+├── contexts/
+├── functions/
+├── App.css
+├── App.js
+├── index.css
+└── index.js
 ```
 
 ## Algorithm
