@@ -1,4 +1,4 @@
-# OptiRoute 🚀
+# OptiRoute
 
 _A Visual Traveling Salesman Problem (TSP) Solver_
 
@@ -31,7 +31,7 @@ It provides an **interactive graph canvas** powered by ReactFlow and a **step-by
 
 https://opti-route-mu.vercel.app/
 
-Try it locally 👇
+Try it locally 
 
 ---
 
